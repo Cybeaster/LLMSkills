@@ -1,5 +1,11 @@
 # LLMSkills
 
+This repository is public. Keep only public skills, plugin source and reusable setup
+code here. Personal skills, installed-plugin inventories, account configuration,
+machine-specific hooks, credentials and memory belong outside this checkout.
+
+For a shared local Claude/Codex resource store, see [shared storage setup](docs/shared-storage.md).
+
 A collection of agent skills, packaged as a plugin for **both Claude Code and Codex**.
 
 The skills themselves are plain [`SKILL.md`](https://github.com/openai/codex/blob/main/docs/skills.md)

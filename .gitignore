@@ -2,3 +2,12 @@
 .bkit/
 .claude/
 .worktrees/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.local.json
+# Personal exports must never become part of this public marketplace.
+/shared/
+/private/
+/personal/
